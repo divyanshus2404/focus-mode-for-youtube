@@ -27,19 +27,21 @@ html.ytf-on.ytf-comments ytd-watch-flexy ytd-comments-entry-point-header-rendere
   display: none !important;
 }
 
-/* ---------- End screen: video wall, end cards, "More videos" on pause, fullscreen grid ---------- */
-html.ytf-on.ytf-endscreen .html5-endscreen,
-html.ytf-on.ytf-endscreen .ytp-endscreen-content,
-html.ytf-on.ytf-endscreen .ytp-ce-element,
-html.ytf-on.ytf-endscreen .ytp-pause-overlay,
-html.ytf-on.ytf-endscreen .ytp-pause-overlay-container,
-html.ytf-on.ytf-endscreen .ytp-autonav-endscreen-countdown-overlay,
-html.ytf-on.ytf-endscreen .ytp-fullscreen-grid,
-html.ytf-on.ytf-endscreen .ytp-fullscreen-grid-peeking,
-html.ytf-on.ytf-endscreen .ytp-modern-videowall-still,
-html.ytf-on.ytf-endscreen .ytp-suggested-action,
-html.ytf-on.ytf-endscreen .ytp-cards-teaser,
-html.ytf-on.ytf-endscreen .ytp-cards-button {
+/* ---------- End screen: video wall, end cards, "More videos" on pause, fullscreen grid ----------
+   Every rule matches only things INSIDE the player (".html5-video-player ..."). YouTube also puts
+   classes like ytp-fullscreen-grid-peeking on the player itself in fullscreen, and hiding those
+   would hide the whole video. */
+html.ytf-on.ytf-endscreen .html5-video-player .html5-endscreen,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-endscreen-content,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-ce-element,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-pause-overlay,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-pause-overlay-container,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-autonav-endscreen-countdown-overlay,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-fullscreen-grid,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-modern-videowall-still,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-suggested-action,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-cards-teaser,
+html.ytf-on.ytf-endscreen .html5-video-player .ytp-cards-button {
   display: none !important;
 }
 

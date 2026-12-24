@@ -1,6 +1,6 @@
 # Focus Mode for YouTube
 
-**Just the video. No rabbit holes.**
+**Just the video. No rabbit holes.** · [Website](https://divyanshus2404.github.io/focus-mode-for-youtube/)
 
 A small browser extension for Chrome, Brave, Edge and Arc. It hides everything around a YouTube video that pulls you away from it, so you watch what you came for and get back to work. It's made for studying, including split screen next to your code editor or notes.
 

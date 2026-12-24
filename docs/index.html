@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Focus Mode for YouTube: hide recommendations, comments &amp; autoplay</title>
+<meta name="description" content="Free browser extension that hides YouTube's recommended videos, comments, end screens and autoplay, so you can study and focus on the video you're watching. Works in split screen. Collects no data.">
+<meta name="theme-color" content="#2b2363">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="canonical" href="https://divyanshus2404.github.io/focus-mode-for-youtube/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Focus Mode for YouTube">
+<meta property="og:description" content="Watch the video. Skip the rabbit hole. Hides recommendations, comments, end screens and autoplay.">
+<meta property="og:url" content="https://divyanshus2404.github.io/focus-mode-for-youtube/">
+<meta property="og:image" content="https://divyanshus2404.github.io/focus-mode-for-youtube/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="28" height="28"> Focus Mode <span class="brand-for">for YouTube</span></a>
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a href="#support">Support</a>
+    </nav>
+    <a class="btn btn-small" data-install href="https://github.com/divyanshus2404/focus-mode-for-youtube#install">Get it free</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Free extension for Chrome, Brave, Edge &amp; Arc</p>
+        <h1>Watch the video.<br>Skip the rabbit&nbsp;hole.</h1>
+        <p class="lead">You open YouTube for one lecture, and 40 minutes later you're watching something else. Focus Mode hides the recommendations, comments, end screens and autoplay, so you watch what you came for and get back to work.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" data-install href="https://github.com/divyanshus2404/focus-mode-for-youtube#install"><span data-install-label>Get it free on GitHub</span></a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="store-note" data-store-note>Coming soon to the Chrome Web Store. Until then, installing takes about a minute.</p>
+        <ul class="trust">
+          <li>No account</li><li>No tracking</li><li>Works in split screen</li>
+        </ul>
+      </div>
+      <div class="hero-visual" id="how">
+        <figure class="shot shot-before">
+          <figcaption>Before</figcaption>
+          <img src="assets/before.jpg" alt="YouTube video page with recommended videos below the video" width="410" height="529">
+        </figure>
+        <figure class="shot shot-after">
+          <figcaption class="good">With Focus Mode</figcaption>
+          <img src="assets/after.jpg" alt="The same page with Focus Mode on: only the video, title and description" width="410" height="529">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <h2>Everything that pulls you away, gone</h2>
+      <p class="section-lead">Each part can be switched on or off from the toolbar icon, and changes apply instantly.</p>
+      <div class="grid">
+        <article class="card"><div class="ico" aria-hidden="true">▦</div><h3>No recommendations</h3><p>The sidebar and the endless list under the video in split screen, including the topic chips.</p></article>
+        <article class="card"><div class="ico" aria-hidden="true">💬</div><h3>No comments</h3><p>No arguments, no "who's watching in 2026", no scrolling.</p></article>
+        <article class="card"><div class="ico" aria-hidden="true">⏹</div><h3>No end-screen wall</h3><p>When the video ends, it just ends. No grid of thumbnails, end cards or "More videos" on pause.</p></article>
+        <article class="card"><div class="ico" aria-hidden="true">⏭</div><h3>Autoplay off</h3><p>The next video doesn't start on its own. If you turn autoplay back on yourself, it's left alone.</p></article>
+        <article class="card"><div class="ico" aria-hidden="true">☰</div><h3>Your playlist stays</h3><p>Watching a course? The playlist panel stays put, so lesson 4 is one click away.</p></article>
+        <article class="card"><div class="ico" aria-hidden="true">⌥</div><h3>One shortcut</h3><p><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> turns Focus Mode on or off. You can also hide the home feed, Shorts or the description.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Study -->
+  <section class="section section-alt">
+    <div class="wrap split">
+      <div class="split-copy">
+        <p class="eyebrow">Made for studying</p>
+        <h2>Lecture on one side. Your code on the other.</h2>
+        <p>In split screen, YouTube moves its recommendations right under the video, exactly where your eyes land. Focus Mode removes them at every window size, so a half-screen YouTube shows just the lesson.</p>
+        <p>It works with course playlists, DSA series, GATE prep and long one-shot videos: the playlist stays, and the distractions don't.</p>
+      </div>
+      <figure class="shot shot-wide"><img src="assets/playlist.jpg" alt="Full-width YouTube with Focus Mode: the video and course playlist, no recommendations" width="900" height="563" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- Control -->
+  <section class="section">
+    <div class="wrap split split-rev">
+      <figure class="popup-shot"><img src="assets/popup.png" alt="Focus Mode settings panel with switches" width="280" height="405" loading="lazy"></figure>
+      <div class="split-copy">
+        <p class="eyebrow">You're in control</p>
+        <h2>Switch anything back in one click</h2>
+        <p>Need the comments for a solution someone posted? Flip one switch and they're back. Changes apply instantly, without reloading the page.</p>
+        <p>The video, title, channel, likes and description always stay. Focus Mode only removes what gets in the way.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="section section-alt" id="privacy">
+    <div class="wrap narrow center">
+      <p class="eyebrow">Private by design</p>
+      <h2>It collects nothing. Really.</h2>
+      <p class="section-lead">No account, no analytics, no ads, no tracking, and nothing sent anywhere. Its only permission saves your on/off settings, and it runs only on youtube.com. The code is open, so you can check it yourself.</p>
+      <p><a class="link" href="https://github.com/divyanshus2404/focus-mode-for-youtube/blob/main/PRIVACY.md">Read the privacy policy</a> · <a class="link" href="https://github.com/divyanshus2404/focus-mode-for-youtube">View the source code</a></p>
+    </div>
+  </section>
+
+  <!-- Pro teaser -->
+  <section class="section">
+    <div class="wrap narrow center">
+      <p class="eyebrow">Coming later</p>
+      <h2>Focus Mode Pro</h2>
+      <p class="section-lead">Optional extras for the days your willpower runs out: a daily YouTube time limit, focus hours, and a lock so you can't switch it off at 1 a.m. Everything on this page stays free.</p>
+      <p><a class="link" href="https://github.com/divyanshus2404/focus-mode-for-youtube">Star the project on GitHub</a> to follow along.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap narrow">
+      <h2 class="center">Questions</h2>
+      <details><summary>Is it really free?</summary><p>Yes. Every feature on this page is free and stays free. Optional Pro extras may come later, and tips are welcome but never required.</p></details>
+      <details><summary>Which browsers does it work in?</summary><p>Chrome, Brave, Microsoft Edge, Arc, Opera and other Chromium browsers on desktop. It doesn't work in the YouTube phone app.</p></details>
+      <details><summary>Is it an ad blocker?</summary><p>No. It hides recommendations, comments and end screens. It doesn't block YouTube's video ads.</p></details>
+      <details><summary>Will it hide my course playlist?</summary><p>No. When you watch from a playlist, the playlist panel stays visible. Only the recommendations around it are hidden.</p></details>
+      <details><summary>How do I install it before it's on the Chrome Web Store?</summary><p>Download the code from <a class="link" href="https://github.com/divyanshus2404/focus-mode-for-youtube">GitHub</a> (Code → Download ZIP) and unzip it. Then open <code>chrome://extensions</code>, turn on <b>Developer mode</b>, click <b>Load unpacked</b> and choose the folder. It takes about a minute.</p></details>
+      <details><summary>Something reappeared after a YouTube update. What now?</summary><p>YouTube changes its layout now and then. <a class="link" href="https://github.com/divyanshus2404/focus-mode-for-youtube/issues">Report it on GitHub</a> and it'll get fixed. Store installs update automatically.</p></details>
+    </div>
+  </section>
+
+  <!-- Support -->
+  <section class="section" id="support">
+    <div class="wrap narrow center">
+      <p class="eyebrow">Support</p>
+      <h2>Helped you focus? Buy me a chai.</h2>
+      <p class="section-lead">Focus Mode is built and kept working by one developer. Tips help keep it maintained as YouTube changes.</p>
+      <div class="upi">
+        <img src="assets/upi-qr.svg" alt="UPI QR code for focusmode@ptaxis" width="180" height="180">
+        <div>
+          <p class="upi-title">Pay with any UPI app</p>
+          <p class="upi-id"><code>focusmode@ptaxis</code></p>
+          <p class="upi-hint">Google Pay, PhonePe, Paytm, BHIM. Any amount helps.</p>
+        </div>
+      </div>
+      <p class="small">No money? Sharing it with a friend helps just as much.</p>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final">
+    <div class="wrap center">
+      <h2>Your next study session, without the detours.</h2>
+      <a class="btn btn-primary" data-install href="https://github.com/divyanshus2404/focus-mode-for-youtube#install"><span data-install-label>Get it free on GitHub</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>Focus Mode for YouTube · <a href="https://github.com/divyanshus2404/focus-mode-for-youtube">GitHub</a> · <a href="https://github.com/divyanshus2404/focus-mode-for-youtube/blob/main/PRIVACY.md">Privacy</a></p>
+    <p class="disclaimer">An independent project. Not affiliated with, endorsed by, or sponsored by YouTube or Google.</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

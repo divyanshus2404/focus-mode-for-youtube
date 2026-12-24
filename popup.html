@@ -12,7 +12,9 @@
   li { display: flex; align-items: center; justify-content: space-between; padding: 8px 16px; }
   li span small { display: block; color: #8a8a8a; font-size: 11px; }
   .off ul { opacity: .4; pointer-events: none; }
-  footer { padding: 10px 16px 14px; color: #777; font-size: 11px; border-top: 1px solid #2a2a2a; }
+  footer { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px 12px; color: #777; font-size: 11px; border-top: 1px solid #2a2a2a; }
+  .support { color: #b9b0ff; text-decoration: none; font-weight: 500; padding: 4px 8px; margin-right: -8px; border-radius: 6px; }
+  .support:hover { background: #2a2650; color: #d6d0ff; }
   kbd { background: #2a2a2a; border-radius: 4px; padding: 1px 5px; font: inherit; color: #ccc; }
   /* switch */
   .sw { position: relative; width: 34px; height: 20px; flex: none; }
@@ -41,7 +43,7 @@
     <li><span>Home page feed</span><label class="sw"><input type="checkbox" id="home"><i></i></label></li>
     <li><span>Shorts</span><label class="sw"><input type="checkbox" id="shorts"><i></i></label></li>
   </ul>
-  <footer>Switched on = hidden. Shortcut: <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>F</kbd></footer>
+  <footer><span>On = hidden · <kbd>⌥</kbd><kbd>⇧</kbd><kbd>F</kbd></span><a class="support" href="support.html" target="_blank">☕ Support this</a></footer>
   <script src="popup.js"></script>
 </body>
 </html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support Focus Mode for YouTube</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #f1f1f1;
+         background: linear-gradient(160deg, #1d1838 0%, #2b2363 55%, #3b2f8a 100%); display: flex; align-items: center; justify-content: center; padding: 40px 20px; }
+  main { width: 100%; max-width: 760px; text-align: center; }
+  .logo { width: 64px; height: 64px; }
+  h1 { font-size: 30px; margin: 14px 0 6px; letter-spacing: -0.01em; }
+  .lead { color: #c9c4f0; margin: 0 auto 32px; max-width: 520px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; text-align: left; }
+  .card { background: rgba(14, 12, 30, .55); border: 1px solid rgba(255,255,255,.08); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; }
+  .card h2 { font-size: 17px; margin: 0; }
+  .card .where { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: #9ef0c0; font-weight: 600; margin-bottom: 4px; }
+  .card p { color: #b8b3dd; font-size: 13px; margin: 6px 0 16px; }
+  .qr { background: #fff; border-radius: 12px; padding: 12px; width: 196px; height: 196px; margin: 0 auto 14px; display: block; }
+  .upi { display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,.06); border-radius: 10px; padding: 8px 8px 8px 12px; font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .upi span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  button, .btn { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; border: 0; border-radius: 8px; cursor: pointer; }
+  .copy { background: #5b4bdb; color: #fff; padding: 6px 12px; }
+  .copy:hover { background: #6d5ef0; }
+  .btn { display: block; text-align: center; text-decoration: none; background: #fff; color: #1d1838; padding: 13px 16px; font-size: 15px; margin-top: auto; }
+  .btn:hover { background: #ecebff; }
+  .kofi-art { font-size: 64px; text-align: center; margin: 18px 0 24px; }
+  .other { margin-top: 32px; color: #c9c4f0; font-size: 14px; }
+  .other a { color: #fff; }
+  [hidden] { display: none !important; }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="icons/icon128.png" alt="">
+  <h1>Support Focus Mode for YouTube</h1>
+  <p class="lead">It's free and it stays free. If it's helped you study or get work done, a small tip helps me keep it working as YouTube changes.</p>
+
+  <div class="cards">
+    <section class="card" id="upi-card">
+      <div class="where">In India</div>
+      <h2>Pay with UPI</h2>
+      <p>Scan with Google Pay, PhonePe, Paytm or any UPI app. Any amount helps.</p>
+      <img class="qr" src="support/upi-qr.svg" alt="UPI QR code">
+      <div class="upi"><span id="upi-id"></span><button class="copy" id="copy">Copy</button></div>
+    </section>
+
+    <section class="card" id="kofi-card">
+      <div class="where">Anywhere</div>
+      <h2>Tip on Ko-fi</h2>
+      <p>Pay by card or PayPal. No account needed.</p>
+      <div class="kofi-art" aria-hidden="true">☕</div>
+      <a class="btn" id="kofi" target="_blank" rel="noopener">Tip on Ko-fi</a>
+    </section>
+  </div>
+
+  <p class="other">No money? That's fine. Sharing it with a friend or
+    <a href="https://github.com/divyanshus2404/focus-mode-for-youtube" target="_blank" rel="noopener">starring it on GitHub</a> helps too.</p>
+</main>
+<script src="support.js"></script>
+</body>
+</html>

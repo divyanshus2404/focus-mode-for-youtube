@@ -45,11 +45,32 @@ Each one can be switched on or off from the toolbar icon.
 
 No account, no tracking, no analytics, no data collected. The only permission is `storage`, used to save your settings. It runs only on `www.youtube.com`. See [PRIVACY.md](PRIVACY.md).
 
+## Support
+
+It's free and stays free. If it helps you, you can leave a tip. In the extension, click **☕ Support this** at the bottom of the popup, or pay here:
+
+<img src="support/upi-qr.svg" alt="UPI QR code" width="180">
+
+**UPI:** `focusmode@ptaxis` (scan with Google Pay, PhonePe, Paytm or any UPI app)
+
+No money? Starring this repo or sharing it with a friend helps too.
+
 ## How it works
 
 - `content.js` puts a class on the page for each section you chose to hide, and switches off YouTube's autoplay toggle.
 - `focus.css` hides those sections.
 - `popup.html` / `popup.js` is the settings panel. `background.js` handles the keyboard shortcut.
+- `support.html` / `support.js` is the Support page. The QR code is a bundled image, so nothing is loaded from the internet.
+
+### Changing the support details
+
+Edit the two values at the top of `support.js` (`UPI_ID`, `KOFI_URL`). Leave one empty to hide that option. If you change the UPI ID, regenerate the QR code:
+
+```bash
+npx qrcode -t svg -o support/upi-qr.svg "upi://pay?pa=NEW_ID@bank&pn=Your%20Name&cu=INR&tn=Support%20Focus%20Mode%20for%20YouTube"
+```
+
+### If YouTube changes its layout
 
 YouTube changes its layout now and then. If something comes back, the rules are in `focus.css`, one block per section. Issues and pull requests are welcome.
 
